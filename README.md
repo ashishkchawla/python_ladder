@@ -18,6 +18,7 @@ python_ladder/
 ├── create_notebook.py        # Utility script for creating notebooks
 ├── README.md                 # This file - project documentation
 └── venv/                     # Python virtual environment
+|__ solved/                   # Solved notebooks 
 ```
 
 ## Prerequisites
