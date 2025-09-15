@@ -15,7 +15,6 @@ python_ladder/
 ├── python_intermediate.py    # Intermediate Python exercises (script version)
 ├── python_basics.ipynb       # Basic Python exercises (Jupyter notebook)
 ├── python_intermediate.ipynb # Intermediate Python exercises (Jupyter notebook)
-├── python_basics_solved.ipynb # Solutions to basic exercises
 ├── create_notebook.py        # Utility script for creating notebooks
 ├── README.md                 # This file - project documentation
 └── venv/                     # Python virtual environment
